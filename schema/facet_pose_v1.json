@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Neutral rigid facet pose, version 1",
+  "type": "object",
+  "required": ["schema", "frame", "length_unit", "facets"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "facet-pose-v1"},
+    "frame": {"const": "right-handed Cartesian XYZ"},
+    "length_unit": {"const": "m"},
+    "facets": {"type": "array", "minItems": 1, "items": {"$ref": "#/definitions/facet"}},
+    "receiver": {"$ref": "#/definitions/planar_receiver"}
+  },
+  "definitions": {
+    "vec3": {
+      "type": "array", "minItems": 3, "maxItems": 3,
+      "items": {"type": "number"}
+    },
+    "positive_length": {"type": "number", "exclusiveMinimum": 0},
+    "facet": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "center_m", "right", "up", "outward_normal", "width_m", "height_m"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,63}$"},
+        "center_m": {"$ref": "#/definitions/vec3"},
+        "right": {"$ref": "#/definitions/vec3"},
+        "up": {"$ref": "#/definitions/vec3"},
+        "outward_normal": {"$ref": "#/definitions/vec3"},
+        "width_m": {"$ref": "#/definitions/positive_length"},
+        "height_m": {"$ref": "#/definitions/positive_length"}
+      }
+    },
+    "planar_receiver": {
+      "type": "object", "additionalProperties": false,
+      "required": ["center_m", "width_m", "height_m"],
+      "properties": {
+        "center_m": {"$ref": "#/definitions/vec3"},
+        "width_m": {"$ref": "#/definitions/positive_length"},
+        "height_m": {"$ref": "#/definitions/positive_length"}
+      }
+    }
+  }
+}

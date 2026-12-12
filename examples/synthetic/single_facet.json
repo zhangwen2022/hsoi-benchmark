@@ -1,0 +1,41 @@
+{
+  "schema": "facet-pose-v1",
+  "frame": "right-handed Cartesian XYZ",
+  "length_unit": "m",
+  "facets": [
+    {
+      "id": "S1",
+      "center_m": [
+        0.27,
+        -0.14,
+        0.1
+      ],
+      "width_m": 0.56,
+      "height_m": 0.37,
+      "right": [
+        0.9848849056213912,
+        0,
+        -0.1732100536318356
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "outward_normal": [
+        0.1732100536318356,
+        0,
+        0.9848849056213912
+      ]
+    }
+  ],
+  "receiver": {
+    "center_m": [
+      1.25,
+      -0.14,
+      2.8
+    ],
+    "width_m": 1.25,
+    "height_m": 0.91
+  }
+}

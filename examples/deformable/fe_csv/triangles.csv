@@ -1,0 +1,7 @@
+triangle_id,facet_id,node_a,node_b,node_c
+TA1,A,A1,A2,A3
+TA2,A,A1,A3,A4
+TB1,B,B1,B2,B3
+TB2,B,B1,B3,B4
+TC1,C,C1,C2,C3
+TC2,C,C1,C3,C4

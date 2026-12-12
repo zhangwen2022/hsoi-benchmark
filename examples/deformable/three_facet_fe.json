@@ -1,0 +1,14 @@
+{
+  "schema": "hsoi-surface-v1",
+  "length_unit": "m",
+  "axis_height_above_ground_m": 1.4,
+  "sun": {"altitude_deg": 90, "azimuth_deg": 0},
+  "receiver": {"center_xyz_m": [0, 0, 1.8], "datum": "ground", "radius_m": 1.25, "height_m": 2.4},
+  "source": {
+    "kind": "fe_csv", "datum": "rotation",
+    "nodes_csv": "fe_csv/nodes.csv", "triangles_csv": "fe_csv/triangles.csv",
+    "outward_csv": "fe_csv/outward.csv", "displacements_csv": "fe_csv/displacements.csv"
+  },
+  "states": {"reference": {"kind": "zero"}, "deformed": {"kind": "fe", "state_id": "S1"}},
+  "sampling": {"rays": 48000, "seed": 1439}
+}

@@ -1,0 +1,91 @@
+# Wen Zhang (张雯) is the sole human software author, creator and maintainer.
+# Affiliation: Chang'an University (长安大学).
+# Codex assisted with code implementation, debugging, testing and documentation.
+cff-version: 1.2.0
+message: "If you use HSOI Benchmark, please cite this software and its version."
+title: "Heliostat Structural–Optical Interface Benchmark (HSOI Benchmark)"
+type: software
+version: "0.3.0"
+license: MIT
+abstract: "A numerical benchmark for ideal heliostat interception using rigid facets and deformable triangular mirror surfaces."
+authors:
+  - family-names: Zhang
+    given-names: Wen
+    alias: "张雯"
+    affiliation: "Chang'an University"
+    orcid: "https://orcid.org/0009-0002-1034-2568"
+contact:
+  - family-names: Zhang
+    given-names: Wen
+    email: "zhangsummer2023@gmail.com"
+keywords:
+  - heliostat
+  - concentrating solar power
+  - geometrical optics
+  - mirror deformation
+  - scientific software
+references:
+  - type: article
+    title: "Multi-physics investigation of concentrating efficiency degradation in heliostats caused by wind-induced deformations"
+    authors:
+      - family-names: Zhang
+        given-names: Wen
+      - family-names: Xing
+        given-names: Guohua
+      - family-names: Tao
+        given-names: Junjie
+      - family-names: Wei
+        given-names: Mingtong
+      - family-names: Wu
+        given-names: Yanru
+      - family-names: Liu
+        given-names: Yin
+      - family-names: Gallego
+        given-names: "José F."
+    journal: "Renewable Energy"
+    volume: 258
+    year: 2026
+    doi: "10.1016/j.renene.2025.124939"
+  - type: article
+    title: "大型矩形定日镜风致振动聚光效率影响研究"
+    authors:
+      - family-names: Xing
+        given-names: Guohua
+      - family-names: Zhang
+        given-names: Wen
+      - family-names: Wu
+        given-names: Yanru
+      - family-names: Liu
+        given-names: Yin
+      - family-names: Miao
+        given-names: Pengyong
+      - family-names: Fan
+        given-names: Tao
+    journal: "Acta Energiae Solaris Sinica"
+    volume: 46
+    issue: 10
+    start: 360
+    end: 368
+    year: 2025
+    doi: "10.19912/j.0254-0096.tynxb.2024-1545"
+  - type: article
+    title: "Wind-induced optical degradation in heliostats: A site-specific probabilistic assessment with joint wind–tracking sampling"
+    authors:
+      - family-names: Zhang
+        given-names: Wen
+      - family-names: Xing
+        given-names: Guohua
+      - family-names: Gao
+        given-names: Lei
+      - family-names: Liu
+        given-names: Yin
+      - family-names: Wu
+        given-names: Yanru
+      - family-names: Gallego
+        given-names: "José F."
+      - family-names: "Magee Rosado"
+        given-names: "Sebastián"
+    journal: "Renewable Energy"
+    volume: 277
+    year: 2026
+    doi: "10.1016/j.renene.2026.126492"

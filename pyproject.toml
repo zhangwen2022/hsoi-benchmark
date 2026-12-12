@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==65.6.3", "wheel==0.38.4"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hsoi-benchmark"
+version = "0.3.0"
+description = "Geometric-optics benchmark for rigid and deformable heliostat facets with a finite receiver"
+readme = "README.md"
+license = {file = "LICENSE"}
+classifiers = ["License :: OSI Approved :: MIT License"]
+# Wen Zhang (张雯), Chang'an University (长安大学). ORCID: https://orcid.org/0009-0002-1034-2568
+# Wen Zhang is the sole human author, creator and maintainer.
+# Codex assisted with code implementation, debugging, testing and documentation.
+authors = [{name = "Wen Zhang", email = "zhangsummer2023@gmail.com"}]
+maintainers = [{name = "Wen Zhang", email = "zhangsummer2023@gmail.com"}]
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy==1.23.5", "jsonschema==4.17.3", "matplotlib==3.7.0"]
+
+[project.scripts]
+hsoi = "hsoi.cli:main"
+hsoi-surface = "hsoi.surface_cli:main"
+hsoi-surface-native = "hsoi.surface_soltrace:main"
+
+[tool.setuptools]
+packages = ["hsoi", "hsoi.schema"]
+package-dir = {"" = "src", "hsoi.schema" = "schema"}
+
+[tool.setuptools.package-data]
+hsoi = ["engineering_parameters.json"]
+"hsoi.schema" = ["*.json"]

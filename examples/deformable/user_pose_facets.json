@@ -1,0 +1,10 @@
+{
+  "schema": "facet-pose-v1",
+  "frame": "right-handed Cartesian XYZ",
+  "length_unit": "m",
+  "facets": [
+    {"id":"U1","center_m":[-4,0,0],"width_m":0.94,"height_m":0.78,
+     "right":[0.7071067811865475,0,-0.7071067811865475],"up":[0,1,0],
+     "outward_normal":[0.7071067811865475,0,0.7071067811865475]}
+  ]
+}

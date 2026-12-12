@@ -1,0 +1,25 @@
+{
+  "source_doi": "10.1016/j.renene.2025.124939",
+  "figure": 13,
+  "columns": 7,
+  "rows": 5,
+  "facet_right_m": 1.66,
+  "facet_up_m": 2.0,
+  "gap_m": 0.0,
+  "mirror_axis_above_ground_m": 5.6,
+  "receiver_above_ground_m": 213.0,
+  "reported_slant_m": 244.77,
+  "north_offset_m": 130.0,
+  "receiver_radius_m": 5.5,
+  "receiver_height_m": 27.22,
+  "solar": {
+    "0800": {"altitude_deg": 21.69, "azimuth_deg": 88.59, "normal_elevation_deg": 49.25, "normal_azimuth_deg": 118.20,
+             "mean_displacement_mm": [10.64, 7.46, 10.71, 6.50, 10.42, 7.45, 10.37]},
+    "1300": {"altitude_deg": 76.00, "azimuth_deg": -125.73, "normal_elevation_deg": 69.26, "normal_azimuth_deg": -163.48,
+             "mean_displacement_mm": [6.37, 3.31, 6.51, 4.96, 12.68, 9.13, 12.73]},
+    "1400": {"altitude_deg": 73.97, "azimuth_deg": -105.89, "normal_elevation_deg": 70.21, "normal_azimuth_deg": -156.00,
+             "mean_displacement_mm": [6.11, 3.17, 6.24, 4.96, 12.92, 9.36, 12.89]}
+  },
+  "rotation_about_right_scale_deg": 0.35,
+  "rotation_about_up_scale_deg": 0.20
+}

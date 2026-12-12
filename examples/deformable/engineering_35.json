@@ -1,0 +1,15 @@
+{
+  "schema": "hsoi-surface-v1",
+  "length_unit": "m",
+  "axis_height_above_ground_m": 5.6,
+  "receiver_height_mode": "physical",
+  "sun": {"altitude_deg": 73.97, "azimuth_deg": -105.89},
+  "receiver": {"center_xyz_m": [0, 0, 213], "datum": "ground", "radius_m": 5.5, "height_m": 27.22},
+  "source": {
+    "kind": "array", "focus": "common", "datum": "rotation", "center_xyz_m": [0, 130, 0],
+    "rows": 5, "columns": 7, "facet_width_m": 1.66, "facet_height_m": 2.0,
+    "gap_right_m": 0, "gap_up_m": 0, "grid_m": 0.2
+  },
+  "states": {"reference": {"kind": "zero"}, "deformed": {"kind": "saddle", "amplitude_m": 0.006}},
+  "sampling": {"rays": 96000, "seed": 1439}
+}

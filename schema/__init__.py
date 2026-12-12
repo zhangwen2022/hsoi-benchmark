@@ -1,0 +1,1 @@
+"""Packaged neutral pose schema."""
